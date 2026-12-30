@@ -1,0 +1,32 @@
+{
+ "repo": "4100-foursquare-itp-apis-for-agents-by-agentpopulation",
+ "title": "Foursquare ITP (ArcGIS Online) API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 4166,
+ "unique_urls": 4166,
+ "services": 1,
+ "formats": {
+  "json": 4166
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 4166
+ },
+ "tested_range": {
+  "min": "2026-12-19",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `Foursquare ITP (ArcGIS Online)` (https://services8.arcgis.com/3bloE123Alx3yLoC); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Foursquare_ITP_ArcGIS_Online_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 4166
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
